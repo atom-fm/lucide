@@ -1,6 +1,6 @@
 # Atom Lucide Icons
 
-Lucide provides the SVG catalogue for the `lucide:` icon prefix. The standalone package uses `atom-fm/view` for icon resolution and `atom-fm/di` for service provider registration. Its current Composer constraints select their 0.1 series.
+Lucide provides the SVG catalogue for the `lucide:` icon prefix. The standalone package uses `atom-fm/view` for icon resolution and `atom-fm/di` for service provider registration. Its current Composer constraints select their 1.x series.
 
 ```powershell
 composer require atom-fm/lucide
